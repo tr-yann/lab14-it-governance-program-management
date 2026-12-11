@@ -1,0 +1,15 @@
+[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+
+# Retour d'Expérience : Lab 14
+
+## Ce qui a bien fonctionné
+- **Traduire la Tech en Métier :** Le Tableau de Bord du Programme était l'artefact le plus important. En montrant au CEO que le taux de clic au phishing est passé de 25 % à 12 %, nous avons prouvé que l'argent est utilisé efficacement, plutôt que de simplement dire "nous avons installé un nouveau pare-feu".
+- **COBIT EDM vs. PBRM :** Séparer le rôle du Conseil (Évaluer et Diriger) du rôle du CISO (Planifier et Construire) élimine la confusion qui se produit souvent dans les grandes transformations.
+
+## Ce que je ferais différemment
+- **Intégration Agile :** PMBOK est excellent pour la gouvernance de haut niveau, mais l'équipe de migration cloud utilisait Agile (Scrum). J'ajouterais une section sur la "Gestion de Projet Hybride" pour montrer comment intégrer les sprints Agile dans la structure en cascade du PMP.
+- **Résistance des Parties Prenantes :** J'inclurais un plan de "Gestion du Changement". Le personnel logistique des entrepôts était réticent aux nouveaux contrôles de sécurité (comme le MFA sur leurs scanners). Une stratégie de gestion du changement est essentielle pour l'adoption.
+
+## Risques Résiduels
+- Le budget suppose que le fournisseur du SOC n'augmentera pas ses prix. Un contrat à prix fixe est nécessaire pour atténuer cela.
+- Le calcul du ROI repose sur l'hypothèse que nous ne subirons pas de brèche majeure pendant le programme de 2 ans. Si c'est le cas, le budget pourrait être réaffecté à la réponse aux incidents.
