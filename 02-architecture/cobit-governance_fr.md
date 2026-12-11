@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](cobit-governance_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](cobit-governance_en.md) | 🇫🇷 Version Française
 
 # Modèle de Gouvernance COBIT 2019
 

@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](program-dashboard_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](program-dashboard_en.md) | 🇫🇷 Version Française
 
 # Tableau de Bord Exécutif du Programme
 

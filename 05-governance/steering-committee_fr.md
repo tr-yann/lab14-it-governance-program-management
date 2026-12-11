@@ -1,4 +1,4 @@
-[🇬🇧 Read in English](steering-committee_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](steering-committee_en.md) | 🇫🇷 Version Française
 
 # Termes de Référence du Comité de Pilotage
 

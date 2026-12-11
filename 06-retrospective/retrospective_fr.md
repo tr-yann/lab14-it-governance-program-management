@@ -1,9 +1,9 @@
-[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
 
 # Retour d'Expérience : Lab 14
 
 ## Ce qui a bien fonctionné
-- **Traduire la Tech en Métier :** Le Tableau de Bord du Programme était l'artefact le plus important. En montrant au CEO que le taux de clic au phishing est passé de 25 % à 12 %, nous avons prouvé que l'argent est utilisé efficacement, plutôt que de simplement dire "nous avons installé un nouveau pare-feu".
+- **Traduire la Tech en Métier :** Le Tableau de Bord du Programme était l'artefact le plus important. En montrant au CEO que le taux de clic au phishing est passé de 25 % à 12 %, nous avons prouvé que l'argent est utilisé efficacement, plutôt que de sput in place dire "nous avons installé un nouveau pare-feu".
 - **COBIT EDM vs. PBRM :** Séparer le rôle du Conseil (Évaluer et Diriger) du rôle du CISO (Planifier et Construire) élimine la confusion qui se produit souvent dans les grandes transformations.
 
 ## Ce que je ferais différemment

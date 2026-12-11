@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](pmp-charter_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](pmp-charter_fr.md) | 🇬🇧 English Version
 
 # PMP Program Charter: Cyber Resilience Transformation
 

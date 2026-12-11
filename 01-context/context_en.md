@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
 
 # Context: Cyber Resilience Transformation
 
@@ -7,7 +7,7 @@
 
 The Board is furious. They approved a €10M budget for a 2-year program. The program has three pillars:
 1. **Infrastructure:** Move everything to the cloud with Zero Trust architecture.
-2. **Governance:** Implement ISO 27001 and NIS2 compliance.
+2. **Governance:** put in place ISO 27001 and NIS2 compliance.
 3. **Operations:** Build a 24/7 global SOC.
 
 ## The Challenge

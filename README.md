@@ -1,4 +1,4 @@
-# Lab 14: IT Governance and Program Management
+﻿# Lab 14: IT Governance and Program Management
 
 🇬🇧 English Version (Scroll down for 🇫🇷 French Version)
 
@@ -14,7 +14,7 @@ A global logistics company has suffered three major cyber incidents in one year.
 ## Repository Structure
 - `01-context/`: The transformation scenario.
 - `02-architecture/`: COBIT 2019 governance framework.
-- `03-implementation/`: The PMP Program Charter.
+- `03-put in placeation/`: The PMP Program Charter.
 - `04-operations/`: The Executive Program Dashboard.
 - `05-governance/`: The Steering Committee terms of reference.
 
@@ -39,7 +39,7 @@ Une entreprise mondiale de logistique a subi trois incidents cyber majeurs en un
 ## Structure du Répertoire
 - `01-context/` : Le scénario de transformation.
 - `02-architecture/` : Le cadre de gouvernance COBIT 2019.
-- `03-implementation/` : La Charte de Programme PMP.
+- `03-put in placeation/` : La Charte de Programme PMP.
 - `04-operations/` : Le Tableau de Bord Exécutif du Programme.
 - `05-governance/` : Les termes de référence du Comité de Pilotage.
 

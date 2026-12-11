@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](program-dashboard_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](program-dashboard_fr.md) | 🇬🇧 English Version
 
 # Executive Program Dashboard
 
@@ -17,7 +17,7 @@ The program is on schedule and within budget. However, the "Cloud Migration" str
 | **Security Awareness** (Click rate on phishing tests) | 25% | 12% | < 5% |
 | **Patching SLA** (Critical vulnerabilities patched < 48h) | 40% | 75% | 95% |
 | **SOC Coverage** (Hours monitored per week) | 40 hours | 168 hours (24/7) | 168 hours |
-| **ISO 27001 Compliance** (% controls implemented) | 30% | 55% | 100% |
+| **ISO 27001 Compliance** (% controls put in placeed) | 30% | 55% | 100% |
 
 ## 3. Key Risk Indicators (KRIs)
 

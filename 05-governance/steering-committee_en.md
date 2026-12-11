@@ -1,4 +1,4 @@
-[🇫🇷 Lire en Français](steering-committee_fr.md) | 🇬🇧 English Version
+﻿[🇫🇷 Lire en Français](steering-committee_fr.md) | 🇬🇧 English Version
 
 # Steering Committee Terms of Reference
 
