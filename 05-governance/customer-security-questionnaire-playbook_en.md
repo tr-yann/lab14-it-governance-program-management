@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](customer-security-questionnaire-playbook_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](customer-security-questionnaire-playbook_fr.md) | English Version
 
 # Customer Security Questionnaire & Due Diligence Playbook
 
@@ -26,3 +26,4 @@ Maintain a controlled repository:
 
 ## 5. Metrics
 - Response time, questionnaire completion rate, evidence reuse rate, open gaps, remediation SLA.
+

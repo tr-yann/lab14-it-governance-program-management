@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](vendor-rfp-process_en.md) | 🇫🇷 Version Française
+﻿[Read in English](vendor-rfp-process_en.md) | Version Française
 
 # Processus d'Achat & Appel d'Offres (RFP)
 
@@ -25,3 +25,4 @@ Ne faites pas confiance à la démo. Forcez le fournisseur à réaliser un PoC d
 - **Propriété des Données :** Qui possède les données de télémétrie ? (Doit être le client).
 - **Stratégie de Sortie :** Que deviennent nos données si nous annulons le contrat ?
 - **Responsabilité :** Si l'outil du fournisseur échoue et que nous sommes piratés, quelle est leur responsabilité financière ? (Généralement plafonnée à 12 mois de frais).
+

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](context_en.md) | 🇫🇷 Version Française
+﻿[Read in English](context_en.md) | Version Française
 
 # Contexte : Transformation de la Résilience Cyber
 
@@ -22,3 +22,4 @@ Le CISO n'a jamais géré un budget aussi important. Le CFO exige une preuve men
 1. **Gouvernance :** Une séparation claire entre la Gouvernance (Conseil) et la Gestion (CISO).
 2. **Exécution :** Une charte de projet conforme au PMP qui décrit les livrables.
 3. **Visibilité :** Un tableau de bord qui traduit les progrès techniques (ex: "nous avons patché 50 serveurs") en valeur métier (ex: "nous avons réduit le risque d'arrêt des expéditions de 40%").
+

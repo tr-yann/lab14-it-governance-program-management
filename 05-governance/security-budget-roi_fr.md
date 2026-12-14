@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](security-budget-roi_en.md) | 🇫🇷 Version Française
+﻿[Read in English](security-budget-roi_en.md) | Version Française
 
 # Construire le Business Case de la Sécurité (ROI)
 
@@ -22,3 +22,4 @@ La sécurité est aussi un accélérateur de chiffre d'affaires.
 Ne jamais présenter de métriques techniques (ex: "Nous avons patché 500 serveurs"). Présenter des métriques métiers :
 - "Nous avons réduit le risque d'arrêt d'activité de 60 %."
 - "Nous avons assuré la conformité à NIS2, évitant de potentielles amendes de 10 M€."
+

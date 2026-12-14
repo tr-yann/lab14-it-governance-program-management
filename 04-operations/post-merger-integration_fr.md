@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](post-merger-integration_en.md) | 🇫🇷 Version Française
+﻿[Read in English](post-merger-integration_en.md) | Version Française
 
 # Playbook d'Intégration Post-Fusion (PMI)
 
@@ -22,3 +22,4 @@ Vous avez acheté une nouvelle entreprise. Au Jour 1, vous avez deux réseaux s�
 La sécurité n'est pas seulement technique.
 - Ne licenciez pas le CISO de l'entreprise acquise au Jour 1. Il sait où sont les problèmes cachés.
 - Organisez un exercice de crise conjoint (simulation) dans les 60 premiers jours pour bâtir la confiance entre les deux équipes de sécurité.
+

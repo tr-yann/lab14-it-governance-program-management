@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](program-dashboard_en.md) | 🇫🇷 Version Française
+﻿[Read in English](program-dashboard_en.md) | Version Française
 
 # Tableau de Bord Exécutif du Programme
 
@@ -30,3 +30,4 @@ Le programme est dans les délais et dans le budget. Cependant, le volet "Migrat
 ## 4. Retour sur Investissement (ROI)
 - **Évitement de Coûts :** En évitant une panne d'expédition de 3 jours (comme l'année dernière), nous estimons que ce programme permettra d'économiser 5 M€ en Année 2.
 - **Prime d'Assurance :** Notre prime d'assurance cyber devrait diminuer de 15 % dès l'obtention de la certification ISO 27001.
+

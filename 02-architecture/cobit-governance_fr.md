@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](cobit-governance_en.md) | 🇫🇷 Version Française
+﻿[Read in English](cobit-governance_en.md) | Version Française
 
 # Modèle de Gouvernance COBIT 2019
 
@@ -29,3 +29,4 @@ Le CISO est responsable de l'exécution des objectifs de gestion COBIT suivants 
 - **BAI (Construire, Acquérir, Implémenter) :** Déployer le SOC, migrer vers AWS, mettre en œuvre les contrôles ISO 27001.
 - **DSS (Livrer, Servir, Soutenir) :** Faire fonctionner le SOC 24/7 et gérer les incidents.
 - **MEA (Surveiller, Évaluer, Apprécier) :** Mener des audits internes et suivre les KPI.
+

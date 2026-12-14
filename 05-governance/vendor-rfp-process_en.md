@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](vendor-rfp-process_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](vendor-rfp-process_fr.md) | English Version
 
 # Vendor Procurement & RFP Process
 
@@ -25,3 +25,4 @@ Do not trust the demo. Force the vendor to run a PoC in your environment.
 - **Data Ownership:** Who owns the telemetry data? (Must be the client).
 - **Exit Strategy:** What happens to our data if we cancel the contract?
 - **Liability:** If the vendor's tool fails and we get breached, what is their financial liability? (Usually capped at 12 months of fees).
+

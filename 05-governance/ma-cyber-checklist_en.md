@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](ma-cyber-checklist_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](ma-cyber-checklist_fr.md) | English Version
 
 # M&A Cyber Due Diligence Checklist
 
@@ -23,3 +23,4 @@ When acquiring a company, you inherit their cyber debt. This checklist is used d
 - **Day 1:** Isolate the target's network from the parent company to prevent lateral movement.
 - **Day 30:** Deploy EDR and central logging to the target.
 - **Day 90:** Migrate the target's IAM to the parent company's SSO.
+

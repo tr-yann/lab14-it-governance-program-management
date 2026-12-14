@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](pmp-charter_en.md) | 🇫🇷 Version Française
+﻿[Read in English](pmp-charter_en.md) | Version Française
 
 # Charte de Programme PMP : Transformation de la Résilience Cyber
 
@@ -36,3 +36,4 @@ Exécuter un programme de 2 ans et de 10 M€ pour transformer GlobalLogistics d
 
 ## 6. Autorité du Chef de Projet
 Le Chef de Programme est autorisé à allouer le budget de 10 M€, à embaucher des sous-traitants et à faire remonter tout blocage directement au CISO et au Sponsor du Conseil.
+

@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](security-budget-roi_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](security-budget-roi_fr.md) | English Version
 
 # Building the Security Business Case (ROI)
 
@@ -22,3 +22,4 @@ Security is also a revenue enabler.
 Never present technical metrics (e.g., "We patched 500 servers"). Present business metrics:
 - "We reduced the risk of operational downtime by 60%."
 - "We ensured compliance with NIS2, avoiding potential fines of €10M."
+

@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](customer-security-questionnaire-playbook_en.md) | 🇫🇷 Version Française
+﻿[Read in English](customer-security-questionnaire-playbook_en.md) | Version Française
 
 # Playbook Questionnaires de Sécurité Clients & Due Diligence
 
@@ -26,3 +26,4 @@ Tenir un dépôt contrôlé :
 
 ## 5. Métriques
 - Délai de réponse, taux de complétion, taux de réutilisation des preuves, écarts ouverts, SLA de remédiation.
+

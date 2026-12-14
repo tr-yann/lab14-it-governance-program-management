@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](steering-committee_en.md) | 🇫🇷 Version Française
+﻿[Read in English](steering-committee_en.md) | Version Française
 
 # Termes de Référence du Comité de Pilotage
 
@@ -28,3 +28,4 @@ Le SteerCo a l'autorité pour :
 4. **Revue des Risques :** Examen des 5 principaux risques du programme.
 5. **Escalades :** Toute décision nécessaire du Conseil.
 6. **Divers (AOB).**
+

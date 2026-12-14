@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](pmp-charter_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](pmp-charter_fr.md) | English Version
 
 # PMP Program Charter: Cyber Resilience Transformation
 
@@ -36,3 +36,4 @@ To execute a 2-year, €10M program to transform GlobalLogistics from a reactive
 
 ## 6. Project Manager Authority
 The Program Manager is authorized to allocate the €10M budget, hire contractors, and escalate any roadblocks directly to the CISO and the Board Sponsor.
+

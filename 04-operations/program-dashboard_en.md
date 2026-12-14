@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](program-dashboard_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](program-dashboard_fr.md) | English Version
 
 # Executive Program Dashboard
 
@@ -30,3 +30,4 @@ The program is on schedule and within budget. However, the "Cloud Migration" str
 ## 4. Return on Investment (ROI)
 - **Cost Avoidance:** By preventing a 3-day shipping outage (like last year), we estimate this program will save €5M in Year 2.
 - **Insurance Premium:** Our cyber insurance premium is projected to decrease by 15% upon ISO 27001 certification.
+

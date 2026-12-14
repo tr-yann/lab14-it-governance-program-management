@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](cobit-governance_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](cobit-governance_fr.md) | English Version
 
 # COBIT 2019 Governance Model
 
@@ -29,3 +29,4 @@ The CISO is responsible for executing the following COBIT management objectives:
 - **BAI (Build, Acquire, put in place):** Deploying the SOC, migrating to AWS, put in placeing the ISO 27001 controls.
 - **DSS (Deliver, Service, Support):** Operating the SOC 24/7 and managing incidents.
 - **MEA (Monitor, Evaluate, Assess):** Running internal audits and tracking the KPIs.
+

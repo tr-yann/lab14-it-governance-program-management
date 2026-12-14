@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](post-merger-integration_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](post-merger-integration_fr.md) | English Version
 
 # Post-Merger Integration (PMI) Playbook
 
@@ -22,3 +22,4 @@ You bought a new company. On Day 1, you have two separate networks, two Active D
 Security is not just technical. 
 - Do not fire the acquired CISO on Day 1. They know where the bodies are buried.
 - Run a joint tabletop exercise (crisis simulation) within the first 60 days to build trust between the two security teams.
+

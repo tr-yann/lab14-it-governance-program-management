@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](retrospective_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](retrospective_fr.md) | English Version
 
 # Retrospective: Lab 14
 
@@ -13,3 +13,4 @@
 ## Residual Risks
 - The budget assumes that the SOC vendor will not raise their prices. A fixed-price contract is required to mitigate this.
 - The ROI calculation relies on the assumption that we will not suffer a major breach during the 2-year program. If we do, the budget may be reallocated to incident response.
+

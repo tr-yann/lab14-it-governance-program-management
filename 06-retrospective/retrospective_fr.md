@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](retrospective_en.md) | 🇫🇷 Version Française
+﻿[Read in English](retrospective_en.md) | Version Française
 
 # Retour d'Expérience : Lab 14
 
@@ -13,3 +13,4 @@
 ## Risques Résiduels
 - Le budget suppose que le fournisseur du SOC n'augmentera pas ses prix. Un contrat à prix fixe est nécessaire pour atténuer cela.
 - Le calcul du ROI repose sur l'hypothèse que nous ne subirons pas de brèche majeure pendant le programme de 2 ans. Si c'est le cas, le budget pourrait être réaffecté à la réponse aux incidents.
+

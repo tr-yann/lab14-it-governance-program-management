@@ -1,4 +1,4 @@
-﻿[🇬🇧 Read in English](ma-cyber-checklist_en.md) | 🇫🇷 Version Française
+﻿[Read in English](ma-cyber-checklist_en.md) | Version Française
 
 # Checklist de Due Diligence Cyber (M&A)
 
@@ -23,3 +23,4 @@ Lors de l'acquisition d'une entreprise, vous héritez de sa dette cyber. Cette c
 - **Jour 1 :** Isoler le réseau de la cible de celui de la société mère pour éviter les mouvements latéraux.
 - **Jour 30 :** Déployer l'EDR et la journalisation centrale sur la cible.
 - **Jour 90 :** Migrer l'IAM de la cible vers le SSO de la société mère.
+

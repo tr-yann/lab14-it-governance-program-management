@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](context_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](context_fr.md) | English Version
 
 # Context: Cyber Resilience Transformation
 
@@ -22,3 +22,4 @@ The CISO has never managed a budget this large. The CFO is demanding monthly pro
 1. **Governance:** A clear separation between Governance (Board) and Management (CISO).
 2. **Execution:** A PMP-compliant project charter that outlines the deliverables.
 3. **Visibility:** A dashboard that translates technical progress (e.g., "we patched 50 servers") into business value (e.g., "we reduced the risk of shipping downtime by 40%").
+

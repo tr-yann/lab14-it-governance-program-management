@@ -1,4 +1,4 @@
-﻿[🇫🇷 Lire en Français](steering-committee_fr.md) | 🇬🇧 English Version
+﻿[Lire en Français](steering-committee_fr.md) | English Version
 
 # Steering Committee Terms of Reference
 
@@ -28,3 +28,4 @@ The SteerCo has the authority to:
 4. **Risk Review:** Review of the top 5 program risks.
 5. **Escalations:** Any decisions needed from the Board.
 6. **AOB (Any Other Business).**
+
