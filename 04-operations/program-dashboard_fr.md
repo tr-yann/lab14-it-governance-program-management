@@ -8,7 +8,7 @@
 **Objet :** Transformation de la Résilience Cyber - Progrès et ROI
 
 ## 1. Statut Global : Orange
-Le programme est dans les délais et dans le budget. Cependant, le volet "Migration Cloud" est légèrement en retard en raison de problèmes avec les fournisseurs. Nous utilisons la réserve de contingence de 1 M€ pour embaucher un architecte cloud externe afin d'accélérer le calendrier.
+Le programme est actuellement au statut Orange. Le chantier de migration cloud est retardé par des dépendances fournisseurs. Toute utilisation de la réserve de contingence de 1 M€ pour recruter un architecte cloud externe est soumise à une demande de changement documentée, à l'approbation du Comité de Pilotage, à une prévision actualisée du coût à terminaison et à la confirmation de la conformité au business case approuvé.
 
 ## 2. Indicateurs de Performance (KPI)
 
@@ -17,7 +17,7 @@ Le programme est dans les délais et dans le budget. Cependant, le volet "Migrat
 | **Sensibilisation à la Sécurité** (Taux de clic sur les tests de phishing) | 25% | 12% | < 5% |
 | **SLA de Patching** (Vulnérabilités critiques patchées < 48h) | 40% | 75% | 95% |
 | **Couverture du SOC** (Heures surveillées par semaine) | 40 heures | 168 heures (24/7) | 168 heures |
-| **Conformité ISO 27001** (% de contrôles implémentés) | 30% | 55% | 100% |
+| **Mise en œuvre des contrôles du SMSI** (% de contrôles applicables mis en œuvre et étayés par des preuves) | 30% | 55% | 100% |
 
 ## 3. Indicateurs de Risque (KRI)
 
@@ -28,6 +28,6 @@ Le programme est dans les délais et dans le budget. Cependant, le volet "Migrat
 | **Dépassement de Budget** (Frais de conseil dépassant les prévisions) | Faible | Le CFO surveille mensuellement les factures de conseil. |
 
 ## 4. Retour sur Investissement (ROI)
-- **Évitement de Coûts :** En évitant une panne d'expédition de 3 jours (comme l'année dernière), nous estimons que ce programme permettra d'économiser 5 M€ en Année 2.
-- **Prime d'Assurance :** Notre prime d'assurance cyber devrait diminuer de 15 % dès l'obtention de la certification ISO 27001.
+- **Évitement des coûts :** L'estimation de 5 M€ est une prévision fondée sur un scénario, et non une économie réalisée. La valider à partir du modèle de pertes lié aux interruptions, des hypothèses de probabilité et d'une référence de bénéfices revue indépendamment.
+- **Prime d'assurance :** La baisse de 15 % est une hypothèse de planification non confirmée. Obtenir une confirmation écrite de l'assureur ou du courtier avant de la présenter comme un bénéfice attendu ; la certification ne garantit pas une réduction de prime.
 
