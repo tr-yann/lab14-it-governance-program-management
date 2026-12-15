@@ -28,6 +28,6 @@ The programme is currently Amber. The cloud migration workstream is delayed by v
 | **Budget Overrun** (Consulting fees exceeding forecast) | Low | CFO is monitoring consulting invoices monthly. |
 
 ## 4. Return on Investment (ROI)
-- **Cost Avoidance:** By preventing a 3-day shipping outage (like last year), we estimate this program will save €5M in Year 2.
-- **Insurance Premium:** Our cyber insurance premium is projected to decrease by 15% upon ISO 27001 certification.
+- **Cost avoidance:** The €5M estimate is a scenario-based forecast, not a realised saving. Validate it against the outage loss model, probability assumptions and independently reviewed benefits baseline.
+- **Insurance premium:** The 15% reduction is an unconfirmed planning assumption. Obtain written insurer/broker evidence before reporting it as an expected benefit; certification does not guarantee a premium reduction.
 
