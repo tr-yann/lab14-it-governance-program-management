@@ -22,11 +22,11 @@ Le Conseil doit établir ces trois objectifs pour le Programme de Résilience Cy
 - **Action :** Le Conseil définit l'appétit pour le risque. Il accepte le risque résiduel des 3 piliers (Cloud, ISO 27001, SOC).
 - **Livrable :** Une déclaration d'appétit pour le risque.
 
-## 3. Les Objectifs de Gestion (PBRM)
-Le CISO est responsable de l'exécution des objectifs de gestion COBIT suivants :
+## 3. Les Objectifs de Gestion
+Le CISO coordonne l'exécution avec le CIO et les responsables de processus. Les objectifs de gestion COBIT 2019 pertinents doivent être sélectionnés et adaptés au contexte de l'entreprise et à ses facteurs de conception ; les domaines ne remplacent pas la désignation de responsables nommés.
 
-- **APO (Aligner, Planifier, Organiser) :** Construire la feuille de route stratégique pour les 3 piliers.
-- **BAI (Construire, Acquérir, Implémenter) :** Déployer le SOC, migrer vers AWS, mettre en œuvre les contrôles ISO 27001.
-- **DSS (Livrer, Servir, Soutenir) :** Faire fonctionner le SOC 24/7 et gérer les incidents.
-- **MEA (Surveiller, Évaluer, Apprécier) :** Mener des audits internes et suivre les KPI.
+- **APO (Align, Plan and Organize) :** Maintenir les plans de stratégie, d'architecture d'entreprise, de portefeuille, de budget, de gestion des risques et des fournisseurs.
+- **BAI (Build, Acquire and Implement) :** Gouverner la livraison des solutions, la gestion des changements, leur mise en œuvre et la transition organisationnelle.
+- **DSS (Deliver, Service and Support) :** Exploiter les services de sécurité, la continuité, la gestion des incidents et les opérations métier.
+- **MEA (Monitor, Evaluate and Assess) :** Surveiller la performance, le contrôle interne, la conformité et les résultats d'assurance.
 
