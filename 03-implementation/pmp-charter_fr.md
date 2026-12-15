@@ -29,7 +29,7 @@ Exécuter un programme de 2 ans et de 10 M€ pour transformer GlobalLogistics d
 | :--- | :--- | :--- | :--- | :--- |
 | Approuver le Budget | **A** | R | C | C |
 | Exécuter la Migration Cloud | I | C | **A/R** | I |
-| Surveiller les KPI | **A** | R | I | C |
+| Surveiller les KPI | I | **A/R** | C | I |
 | Approuver l'Acceptation du Risque | **A** | R | I | I |
 
 *(A = Responsable final, R = Réalise, C = Consulté, I = Informé)*
