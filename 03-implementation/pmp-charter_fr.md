@@ -28,7 +28,7 @@ Exécuter un programme de 2 ans et de 10 M€ pour transformer GlobalLogistics d
 | Activité | Conseil (Sponsor) | CISO | CIO | CFO |
 | :--- | :--- | :--- | :--- | :--- |
 | Approuver le Budget | **A** | R | C | C |
-| Exécuter la Migration Cloud | I | **A** | R | I |
+| Exécuter la Migration Cloud | I | C | **A/R** | I |
 | Surveiller les KPI | **A** | R | I | C |
 | Approuver l'Acceptation du Risque | **A** | R | I | I |
 
