@@ -18,7 +18,7 @@ The Steering Committee (SteerCo) provides strategic direction and oversight for 
 The SteerCo has the authority to:
 - Approve changes to the program scope.
 - Release contingency funds.
-- Accept residual risks on behalf of the Board.
+- Recommend residual-risk acceptance to the Board or formally delegated risk owner. The Committee may accept only risks within its written delegation and approved risk appetite.
 - Halt the program if the risk to the business becomes too high.
 
 ## 5. Standard Agenda
