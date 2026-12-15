@@ -30,7 +30,7 @@ To execute a 2-year, €10M program to transform GlobalLogistics from a reactive
 | Approve Budget | **A** | R | C | C |
 | Execute Cloud Migration | I | C | **A/R** | I |
 | Monitor KPIs | I | **A/R** | C | I |
-| Approve Risk Acceptance | **A** | R | I | I |
+| Approve Risk Acceptance | **A** | R | C | C |
 
 *(A = Accountable, R = Responsible, C = Consulted, I = Informed)*
 
