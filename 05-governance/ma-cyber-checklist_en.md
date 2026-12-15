@@ -20,7 +20,8 @@ When acquiring a company, you inherit their cyber debt. This checklist is used d
 - [ ] Are there any "poison pill" contracts with third-party vendors (e.g., massive exit fees for cloud providers)?
 
 ## 4. Post-Merger Integration (PMI) Plan
-- **Day 1:** Isolate the target's network from the parent company to prevent lateral movement.
-- **Day 30:** Deploy EDR and central logging to the target.
-- **Day 90:** Migrate the target's IAM to the parent company's SSO.
+- **Pre-close:** Preserve deal confidentiality, restrict diligence access, identify critical services and agree clean-team handling for sensitive data.
+- **Day 1:** Maintain network separation by default; permit only explicitly approved, monitored interconnections with documented business justification and rollback.
+- **Day 30:** Establish asset and identity inventories, incident escalation, endpoint protection coverage and central security telemetry, prioritising critical assets.
+- **Day 90:** Approve a risk-based IAM and network integration plan; migrate only after identity assurance, privileged access, logging, resilience and rollback tests pass.
 
