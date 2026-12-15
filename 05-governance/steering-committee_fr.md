@@ -18,7 +18,7 @@ Le Comité de Pilotage (SteerCo) fournit une direction stratégique et une super
 Le SteerCo a l'autorité pour :
 - Approuver les modifications de la portée du programme.
 - Libérer les fonds de contingence.
-- Accepter les risques résiduels au nom du Conseil.
+- Recommander l'acceptation des risques résiduels au Conseil ou au propriétaire de risque formellement délégataire. Le Comité ne peut accepter que les risques couverts par sa délégation écrite et l'appétence au risque approuvée.
 - Arrêter le programme si le risque pour l'entreprise devient trop élevé.
 
 ## 5. Ordre du Jour Standard
