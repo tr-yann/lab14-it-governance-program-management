@@ -6,7 +6,7 @@
 When acquiring a company, you inherit their cyber debt. This checklist is used during the Due Diligence phase to identify hidden liabilities before signing the deal.
 
 ## 1. Governance & Compliance (Day 1 Risks)
-- [ ] Is the target compliant with NIS2, DORA, or GDPR? Are there pending regulatory investigations?
+- [ ] Determine whether the target and each relevant entity/service fall within the scope of NIS2, DORA and GDPR; document the legal applicability assessment, competent authorities, registrations, open supervisory matters and remediation commitments.
 - [ ] Does the target have a current ISO 27001 certification, or is it self-declared?
 - [ ] Are there any class-action lawsuits related to data breaches?
 
