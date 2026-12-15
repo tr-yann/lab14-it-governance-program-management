@@ -28,7 +28,7 @@ To execute a 2-year, €10M program to transform GlobalLogistics from a reactive
 | Activity | Board (Sponsor) | CISO | CIO | CFO |
 | :--- | :--- | :--- | :--- | :--- |
 | Approve Budget | **A** | R | C | C |
-| Execute Cloud Migration | I | **A** | R | I |
+| Execute Cloud Migration | I | C | **A/R** | I |
 | Monitor KPIs | **A** | R | I | C |
 | Approve Risk Acceptance | **A** | R | I | I |
 
