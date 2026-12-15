@@ -8,7 +8,7 @@
 **Subject:** Cyber Resilience Transformation - Progress and ROI
 
 ## 1. Overall Status: Amber
-The program is on schedule and within budget. However, the "Cloud Migration" stream is slightly delayed due to vendor issues. We are using the €1M contingency reserve to hire an external cloud architect to accelerate the timeline.
+The programme is currently Amber. The cloud migration workstream is delayed by vendor dependencies. Any use of the €1M contingency reserve for an external architect is subject to documented change control, Steering Committee approval, updated forecast-at-completion and confirmation that the expenditure remains within the approved business case.
 
 ## 2. Key Performance Indicators (KPIs)
 
