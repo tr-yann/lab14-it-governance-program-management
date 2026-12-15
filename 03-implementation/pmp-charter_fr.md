@@ -30,10 +30,10 @@ Exécuter un programme de 2 ans et de 10 M€ pour transformer GlobalLogistics d
 | Approuver le Budget | **A** | R | C | C |
 | Exécuter la Migration Cloud | I | C | **A/R** | I |
 | Surveiller les KPI | I | **A/R** | C | I |
-| Approuver l'Acceptation du Risque | **A** | R | I | I |
+| Approuver l'Acceptation du Risque | **A** | R | C | C |
 
 *(A = Responsable final, R = Réalise, C = Consulté, I = Informé)*
 
 ## 6. Autorité du Chef de Projet
-Le Chef de Programme est autorisé à allouer le budget de 10 M€, à embaucher des sous-traitants et à faire remonter tout blocage directement au CISO et au Sponsor du Conseil.
+Le Chef de Programme pilote les lots approuvés et les engagements dans les limites de délégation. Il ne peut pas réallouer unilatéralement le budget de 10 M€, libérer la réserve de contingence ni accepter un risque résiduel à l'échelle de l'entreprise. Les changements dépassant les tolérances nécessitent l'approbation du Comité de Pilotage ; l'acceptation des risques relève du propriétaire de risque formellement délégataire ou du Conseil.
 
