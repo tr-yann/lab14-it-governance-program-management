@@ -27,13 +27,13 @@ To execute a 2-year, €10M program to transform GlobalLogistics from a reactive
 
 | Activity | Board (Sponsor) | CISO | CIO | CFO |
 | :--- | :--- | :--- | :--- | :--- |
-| Approve Budget | **A** | R | C | C |
-| Execute Cloud Migration | I | **A** | R | I |
-| Monitor KPIs | **A** | R | I | C |
-| Approve Risk Acceptance | **A** | R | I | I |
+| Approve Budget | **A** | C | I | R |
+| Execute Cloud Migration | I | C | **A/R** | I |
+| Monitor KPIs | I | **A/R** | C | I |
+| Approve Risk Acceptance | **A** | R | C | C |
 
 *(A = Accountable, R = Responsible, C = Consulted, I = Informed)*
 
 ## 6. Project Manager Authority
-The Program Manager is authorized to allocate the €10M budget, hire contractors, and escalate any roadblocks directly to the CISO and the Board Sponsor.
+The Program Manager may manage approved work packages and commitments within delegated tolerances. The Program Manager cannot unilaterally reallocate the €10M budget, release contingency, or accept enterprise-level residual risk. Changes beyond tolerance require Steering Committee approval; risk acceptance remains with the formally delegated risk owner or Board.
 

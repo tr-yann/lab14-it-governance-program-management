@@ -6,7 +6,7 @@
 Lors de l'acquisition d'une entreprise, vous héritez de sa dette cyber. Cette checklist est utilisée pendant la phase de Due Diligence pour identifier les passifs cachés avant de signer l'accord.
 
 ## 1. Gouvernance & Conformité (Risques Day 1)
-- [ ] La cible est-elle conforme à NIS2, DORA ou au RGPD ? Y a-t-il des enquêtes réglementaires en cours ?
+- [ ] Déterminer si la cible et chaque entité ou service concerné entrent dans le champ de NIS2, DORA et du RGPD ; documenter l'analyse juridique d'applicabilité, les autorités compétentes, les enregistrements, les procédures de supervision en cours et les engagements de remédiation.
 - [ ] La cible possède-t-elle une certification ISO 27001 en cours de validité, ou est-ce une auto-déclaration ?
 - [ ] Y a-t-il des recours collectifs (class-actions) liés à des violations de données ?
 
@@ -20,7 +20,8 @@ Lors de l'acquisition d'une entreprise, vous héritez de sa dette cyber. Cette c
 - [ ] Y a-t-il des contrats "poison pill" avec des fournisseurs tiers (ex: frais de sortie massifs pour les fournisseurs cloud) ?
 
 ## 4. Plan d'Intégration Post-Fusion (PMI)
-- **Jour 1 :** Isoler le réseau de la cible de celui de la société mère pour éviter les mouvements latéraux.
-- **Jour 30 :** Déployer l'EDR et la journalisation centrale sur la cible.
-- **Jour 90 :** Migrer l'IAM de la cible vers le SSO de la société mère.
+- **Avant la clôture :** Préserver la confidentialité de l'opération, limiter les accès de due diligence, identifier les services critiques et définir un traitement en équipe restreinte pour les données sensibles.
+- **Jour 1 :** Maintenir par défaut la séparation des réseaux ; n'autoriser que des interconnexions explicitement approuvées, surveillées, justifiées par le métier et assorties d'un retour arrière.
+- **Jour 30 :** Établir les inventaires des actifs et identités, l'escalade des incidents, la couverture de protection des terminaux et la télémétrie centralisée, en priorisant les actifs critiques.
+- **Jour 90 :** Approuver un plan d'intégration IAM et réseau fondé sur les risques ; ne migrer qu'après réussite des tests d'identité, d'accès privilégiés, de journalisation, de résilience et de retour arrière.
 

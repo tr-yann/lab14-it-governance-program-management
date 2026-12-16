@@ -22,11 +22,11 @@ The Board must establish these three objectives for the Cyber Resilience Program
 - **Action:** The Board defines the risk appetite. They agree to accept the residual risk of the 3 pillars (Cloud, ISO 27001, SOC).
 - **Output:** Risk appetite statement.
 
-## 3. The Management Objectives (PBRM)
-The CISO is responsible for executing the following COBIT management objectives:
+## 3. The Management Objectives
+The CISO coordinates execution with the CIO and accountable process owners. Select and tailor the relevant COBIT 2019 management objectives using the enterprise context and design factors; the domains are not a substitute for assigning named owners.
 
-- **APO (Align, Plan, Organize):** Building the strategic roadmap for the 3 pillars.
-- **BAI (Build, Acquire, put in place):** Deploying the SOC, migrating to AWS, put in placeing the ISO 27001 controls.
-- **DSS (Deliver, Service, Support):** Operating the SOC 24/7 and managing incidents.
-- **MEA (Monitor, Evaluate, Assess):** Running internal audits and tracking the KPIs.
+- **APO (Align, Plan and Organize):** Maintain the strategy, enterprise architecture, portfolio, budget, risk and supplier-management plans.
+- **BAI (Build, Acquire and Implement):** Govern solution delivery, change enablement, implementation and organisational transition.
+- **DSS (Deliver, Service and Support):** Operate security services, continuity, incident management and business operations.
+- **MEA (Monitor, Evaluate and Assess):** Monitor performance, internal control, compliance and assurance results.
 

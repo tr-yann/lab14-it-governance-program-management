@@ -6,7 +6,7 @@
 When acquiring a company, you inherit their cyber debt. This checklist is used during the Due Diligence phase to identify hidden liabilities before signing the deal.
 
 ## 1. Governance & Compliance (Day 1 Risks)
-- [ ] Is the target compliant with NIS2, DORA, or GDPR? Are there pending regulatory investigations?
+- [ ] Determine whether the target and each relevant entity/service fall within the scope of NIS2, DORA and GDPR; document the legal applicability assessment, competent authorities, registrations, open supervisory matters and remediation commitments.
 - [ ] Does the target have a current ISO 27001 certification, or is it self-declared?
 - [ ] Are there any class-action lawsuits related to data breaches?
 
@@ -20,7 +20,8 @@ When acquiring a company, you inherit their cyber debt. This checklist is used d
 - [ ] Are there any "poison pill" contracts with third-party vendors (e.g., massive exit fees for cloud providers)?
 
 ## 4. Post-Merger Integration (PMI) Plan
-- **Day 1:** Isolate the target's network from the parent company to prevent lateral movement.
-- **Day 30:** Deploy EDR and central logging to the target.
-- **Day 90:** Migrate the target's IAM to the parent company's SSO.
+- **Pre-close:** Preserve deal confidentiality, restrict diligence access, identify critical services and agree clean-team handling for sensitive data.
+- **Day 1:** Maintain network separation by default; permit only explicitly approved, monitored interconnections with documented business justification and rollback.
+- **Day 30:** Establish asset and identity inventories, incident escalation, endpoint protection coverage and central security telemetry, prioritising critical assets.
+- **Day 90:** Approve a risk-based IAM and network integration plan; migrate only after identity assurance, privileged access, logging, resilience and rollback tests pass.
 
