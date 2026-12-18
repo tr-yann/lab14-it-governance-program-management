@@ -14,3 +14,6 @@
 - The budget assumes that the SOC vendor will not raise their prices. A fixed-price contract is required to mitigate this.
 - The ROI calculation relies on the assumption that we will not suffer a major breach during the 2-year program. If we do, the budget may be reallocated to incident response.
 
+## Evidence and interpretation note
+
+The programme budget, KPI values, benefits and status in this case study are illustrative unless supported by linked source evidence. A dashboard value does not prove causation or realised benefit. Distinguish forecast, modelled risk reduction, approved budget, actual spend and independently verified outcome.
