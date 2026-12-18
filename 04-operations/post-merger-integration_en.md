@@ -1,25 +1,28 @@
-﻿[Lire en Français](post-merger-integration_fr.md) | English Version
+[Lire en Français](post-merger-integration_fr.md) | English Version
 
 # Post-Merger Integration (PMI) Playbook
 
-## The Problem
-You bought a new company. On Day 1, you have two separate networks, two Active Directories, and two security teams. If you rush the integration, you create massive lateral movement pathways for attackers.
+## The Challenge
+After an acquisition, the parent and acquired organisation may have separate networks, identity platforms, security teams and operating practices. Rushed integration can create new trust paths, disrupt business services or expand the attack surface.
 
-## 1. Day 1: Isolation & Visibility
-- **Network Isolation:** Do not connect the acquired company's network directly to the parent company. Use a DMZ or an intermediate firewall.
-- **EDR Deployment:** Ensure the parent company's EDR is forcefully installed on all target endpoints immediately.
-- **Identity Freeze:** Freeze all privileged access changes in the acquired company until they are audited.
+## 1. Day 1: Containment, Governance and Visibility
+- **Network Separation:** Keep networks separated by default. Permit only documented, monitored and business-approved connections through controlled gateways.
+- **Endpoint Security:** Inventory endpoint types, operating systems, critical applications and existing security agents. Validate compatibility, licensing and operational impact before deploying the parent company's EDR. Pilot deployment and define rollback before wider rollout.
+- **Privileged Access:** Freeze non-essential privileged-access changes while preserving a controlled emergency-change process with named approvers, logging and time limits.
+- **Accountability:** Identify the acquired company's CISO, security leads, critical suppliers and incident contacts. Retain key personnel where their knowledge is material to safe integration.
 
-## 2. Day 30: Centralized Logging
-- Route the acquired company's logs (firewalls, OS, apps) to the parent company's SIEM.
-- Create specific detection rules for the acquired company's environment (they might have different threat vectors).
+## 2. First 30 Days: Centralised Logging and Risk Assessment
+- Establish secure, approved log forwarding from relevant firewalls, endpoints, identity systems and applications to the parent company's monitoring capability.
+- Create detections tailored to the acquired environment and validate time synchronisation, log integrity, retention and access controls.
+- Complete an initial risk assessment covering exposed services, vulnerabilities, privileged access, third-party dependencies and ongoing incidents.
 
-## 3. Day 90: Identity & Cloud Merge
-- **Active Directory Trust:** Establish a one-way trust between the parent and child AD. Do not merge the domains immediately.
-- **Cloud Consolidation:** If the acquired company uses AWS, connect their accounts to the parent company's AWS Organization. Apply parent company SCPs (Service Control Policies) to enforce guardrails.
+## 3. First 90 Days: Identity and Cloud Integration
+- **Active Directory:** Do not create a trust relationship by default. Assess forest health, identity assurance, privilege paths, legacy dependencies and compromise indicators first. If a temporary trust is necessary, scope it narrowly, document ownership and monitoring, and define an expiry or removal plan.
+- **Cloud Consolidation:** Inventory accounts, workloads, data locations and existing controls before onboarding them to the parent organisation. Test SCPs and guardrails in a non-production or limited scope, document exceptions and provide rollback before broad enforcement.
+- **Operating Model:** Agree service ownership, escalation, incident response, vulnerability remediation and assurance reporting across both organisations.
 
-## 4. The "Cultural" Integration
-Security is not just technical. 
-- Do not fire the acquired CISO on Day 1. They know where the bodies are buried.
-- Run a joint tabletop exercise (crisis simulation) within the first 60 days to build trust between the two security teams.
-
+## 4. Cultural and Organisational Integration
+Security integration depends on people and operational knowledge as well as technology.
+- Establish clear roles and decision rights for the acquired CISO and security team; use retention and transition arrangements where appropriate.
+- Run a joint tabletop exercise within the first 60 days to test escalation, communications and recovery responsibilities.
+- Track integration risks, decisions, dependencies and unresolved exceptions through the programme governance process.
