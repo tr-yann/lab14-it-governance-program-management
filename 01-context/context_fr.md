@@ -1,25 +1,24 @@
-﻿[Read in English](context_en.md) | Version Française
+[Read in English](context_en.md) | Version Française
 
-# Contexte : Transformation de la Résilience Cyber
+# Contexte : Transformation de la résilience cyber
 
-## Le Scénario
-"GlobalLogistics" compte 20 000 employés dans 15 pays. L'entreprise a subi une attaque par rançongiciel qui a paralysé les expéditions pendant 3 jours, une violation de données exposant les factures clients et une attaque DDoS qui a mis hors ligne leur portail de suivi.
+## Scénario
+« GlobalLogistics » est un groupe logistique international fictif comptant 20 000 salariés dans 15 pays. Le scénario suppose qu'il a subi un rançongiciel ayant perturbé les expéditions, une violation de données concernant des factures clients et une attaque DDoS ayant affecté son portail de suivi.
 
-Le Conseil est furieux. Il a approuvé un budget de 10 M€ pour un programme de 2 ans. Le programme a trois piliers :
-1. **Infrastructure :** Tout migrer vers le cloud avec une architecture Zero Trust.
-2. **Gouvernance :** Mettre en œuvre la conformité ISO 27001 et NIS2.
-3. **Opérations :** Construire un SOC mondial 24/7.
+Le Conseil a approuvé un programme de transformation sur deux ans, doté d'un budget illustratif de 10 millions d'euros. Le programme comporte trois axes :
+1. **Technologie et résilience :** évaluer les options cloud, sur site et hybrides ; adopter les principes Zero Trust et moderniser l'infrastructure selon les besoins métier et les risques.
+2. **Gouvernance et assurance :** renforcer la gouvernance IT, le management de la sécurité et la conformité réglementaire, notamment NIS2 lorsque le groupe ou les entités concernées entrent dans son champ d'application.
+3. **Opérations :** établir des capacités de supervision de la sécurité et de réponse aux incidents adaptées, avec une couverture 24/7 lorsque les risques et les besoins opérationnels le justifient.
 
-## Le Défi
-Le CISO n'a jamais géré un budget aussi important. Le CFO exige une preuve mensuelle de ROI (Retour sur Investissement). Le CEO veut savoir si l'entreprise est plus sûre aujourd'hui qu'hier.
+## Défi
+Le RSSI doit gouverner un budget pluriannuel et démontrer des résultats mesurables au directeur financier et au Conseil. Le reporting doit distinguer les livrables réalisés de la réduction effective des risques et des bénéfices métier.
 
-## Contraintes Réglementaires et de Conformité
-- **COBIT 2019 :** Le cadre mondial de gouvernance IT.
-- **PMBOK (Project Management Body of Knowledge) :** La norme de gestion de projet.
-- **NIS2 :** La conformité est obligatoire pour les opérateurs logistiques en Europe.
+## Contexte réglementaire et conformité
+- **COBIT 2019 :** cadre de gouvernance et de management de l'information et des technologies au niveau de l'entreprise.
+- **Guide PMBOK :** corpus de recommandations en gestion de projet ; il ne s'agit pas d'une norme juridique ou universellement obligatoire de gestion de projet.
+- **NIS2 :** l'applicabilité dépend des activités du groupe, de la classification des entités, de leur taille et de la transposition nationale. Les activités de transport, postales et de courrier peuvent relever de secteurs NIS2 différents ; la seule qualité d'« opérateur logistique » ne permet pas de conclure que toutes les entités du groupe sont concernées.
 
-## Critères de Succès
-1. **Gouvernance :** Une séparation claire entre la Gouvernance (Conseil) et la Gestion (CISO).
-2. **Exécution :** Une charte de projet conforme au PMP qui décrit les livrables.
-3. **Visibilité :** Un tableau de bord qui traduit les progrès techniques (ex: "nous avons patché 50 serveurs") en valeur métier (ex: "nous avons réduit le risque d'arrêt des expéditions de 40%").
-
+## Critères de réussite
+1. **Gouvernance :** séparation claire entre la gouvernance du Conseil et la gestion exécutive, avec des propriétaires de risques nommés.
+2. **Exécution :** charte de programme précisant le périmètre, les résultats attendus, les dépendances, les contrôles budgétaires, les jalons de décision et les responsables.
+3. **Visibilité :** tableau de bord reliant les livrables techniques aux résultats métier mesurables au moyen de références initiales, d'indicateurs définis et de preuves. Ne pas revendiquer de pourcentage de réduction du risque sans méthode de mesure défendable.
