@@ -14,3 +14,6 @@
 - Le budget suppose que le fournisseur du SOC n'augmentera pas ses prix. Un contrat à prix fixe est nécessaire pour atténuer cela.
 - Le calcul du ROI repose sur l'hypothèse que nous ne subirons pas de brèche majeure pendant le programme de 2 ans. Si c'est le cas, le budget pourrait être réaffecté à la réponse aux incidents.
 
+## Note sur les preuves et l'interprétation
+
+Le budget, les valeurs KPI, les bénéfices et le statut du programme dans cette étude de cas sont illustratifs, sauf s'ils sont étayés par des preuves sources référencées. Une valeur de tableau de bord ne prouve ni causalité ni bénéfice réalisé. Distinguer prévision, réduction du risque modélisée, budget approuvé, dépenses réelles et résultat vérifié indépendamment.
