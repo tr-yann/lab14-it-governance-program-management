@@ -1,25 +1,24 @@
-﻿[Lire en Français](context_fr.md) | English Version
+[Lire en Français](context_fr.md) | English Version
 
 # Context: Cyber Resilience Transformation
 
-## The Scenario
-"GlobalLogistics" has 20,000 employees across 15 countries. They suffered a ransomware attack that halted shipping for 3 days, a data breach exposing customer invoices, and a DDoS attack that took down their tracking portal.
+## Scenario
+"GlobalLogistics" is a fictional international logistics group with 20,000 employees across 15 countries. The scenario assumes it has suffered a ransomware incident that disrupted shipping, a data breach involving customer invoices and a DDoS incident affecting its tracking portal.
 
-The Board is furious. They approved a €10M budget for a 2-year program. The program has three pillars:
-1. **Infrastructure:** Move everything to the cloud with Zero Trust architecture.
-2. **Governance:** put in place ISO 27001 and NIS2 compliance.
-3. **Operations:** Build a 24/7 global SOC.
+The Board has approved a two-year transformation programme with an illustrative €10 million budget. The programme has three workstreams:
+1. **Technology and resilience:** Assess cloud, on-premises and hybrid options; adopt Zero Trust principles and modernise infrastructure based on business and risk requirements.
+2. **Governance and assurance:** Strengthen IT governance, security management and regulatory compliance, including NIS2 where the group or relevant entities fall within scope.
+3. **Operations:** Establish an appropriate security monitoring and incident-response capability, with 24/7 coverage where justified by risk and operating needs.
 
 ## The Challenge
-The CISO has never managed a budget this large. The CFO is demanding monthly proof of ROI (Return on Investment). The CEO wants to know if the company is safer today than it was yesterday.
+The CISO must govern a multi-year budget and demonstrate measurable outcomes to the CFO and Board. Reporting must distinguish delivered outputs from actual risk reduction and business benefits.
 
-## Regulatory and Compliance Constraints
-- **COBIT 2019:** The global framework for IT governance.
-- **PMBOK (Project Management Body of Knowledge):** The standard for project management.
-- **NIS2:** Compliance is mandatory for logistics operators in Europe.
+## Regulatory and Compliance Context
+- **COBIT 2019:** A framework for enterprise governance and management of information and technology.
+- **PMBOK Guide:** A body of project-management guidance; it is not a legal or universally mandatory project-management standard.
+- **NIS2:** Applicability depends on the group's activities, entity classification, size and national transposition. Transport, postal and courier activities may fall within different NIS2 sectors; "logistics operator" alone does not establish that every group entity is in scope.
 
 ## Success Criteria
-1. **Governance:** A clear separation between Governance (Board) and Management (CISO).
-2. **Execution:** A PMP-compliant project charter that outlines the deliverables.
-3. **Visibility:** A dashboard that translates technical progress (e.g., "we patched 50 servers") into business value (e.g., "we reduced the risk of shipping downtime by 40%").
-
+1. **Governance:** Clear separation between Board governance and executive management, with named risk owners.
+2. **Execution:** A programme charter with scope, outcomes, dependencies, budget controls, decision gates and accountable owners.
+3. **Visibility:** A dashboard that connects technical outputs to measurable business outcomes using baselines, defined metrics and evidence. Do not claim percentage risk reduction without a defensible measurement method.
