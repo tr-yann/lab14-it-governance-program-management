@@ -23,7 +23,7 @@ The programme is currently Amber. The cloud migration workstream is delayed by v
 
 | Risk | Status | Mitigation |
 | :--- | :--- | :--- |
-| **Vendor Delivery Risk** (Cloud architect delay) | High | Hired external contractor. Escalated to AWS account manager. |
+| **Vendor Delivery Risk** (Cloud architect delay) | High | External architect support proposed; proceed only after approved change control and confirmation of budget, scope and procurement authority. Escalate through the agreed AWS/vendor governance channel. |
 | **Staff Burnout** (SOC team working overtime) | Medium | Approved budget to hire 2 additional SOC analysts in Month 7. |
 | **Budget Overrun** (Consulting fees exceeding forecast) | Low | CFO is monitoring consulting invoices monthly. |
 
