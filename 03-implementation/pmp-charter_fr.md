@@ -1,39 +1,41 @@
 ﻿[Read in English](pmp-charter_en.md) | Version Française
 
-# Charte de Programme PMP : Transformation de la Résilience Cyber
+# Charte de programme PMP : transformation de la résilience cyber
 
-## 1. Objectif du Projet
-Exécuter un programme de 2 ans et de 10 M€ pour transformer GlobalLogistics d'une posture de sécurité informatique réactive à une organisation cyber proactive, gouvernée et résiliente.
+> **Cas d'étude illustratif :** GlobalLogistics, le périmètre, les dates, le budget et les bénéfices du programme sont des hypothèses fictives de planification. Ils ne représentent ni des résultats clients réels ni une estimation validée.
+
+## 1. Objectif du projet
+Exécuter un programme de deux ans et de 10 M€ pour transformer GlobalLogistics d'une posture de sécurité informatique réactive en une organisation proactive, gouvernée et résiliente.
 
 ## 2. Périmètre
-- **Inclus :** Migration cloud (AWS), certification ISO 27001, construction du SOC.
-- **Exclus :** Sécurité physique des entrepôts, vérification des antécédents RH (programme séparé).
+- **Inclus :** migration cloud AWS, mise en œuvre et fonctionnement d'un système de management de la sécurité de l'information (SMSI), préparation à l'audit de certification ISO/IEC 27001 et mise en place d'un SOC.
+- **Exclus :** sécurité physique des entrepôts et vérification des antécédents RH (programmes distincts).
 
-## 3. Jalons de Haut Niveau
-- **Mois 3 :** Déploiement de la base cloud (Landing Zone).
-- **Mois 6 :** Lancement en douceur du SOC.
-- **Mois 12 :** Audit de phase 1 de l'ISO 27001.
-- **Mois 18 :** SOC pleinement opérationnel et certifié ISO 27001.
-- **Mois 24 :** Clôture du programme et rapport final sur le ROI.
+## 3. Jalons de haut niveau
+- **Mois 3 :** socle cloud (Landing Zone) déployé et revu.
+- **Mois 6 :** pilote du SOC / lancement opérationnel contrôlé.
+- **Mois 12 :** audit interne du SMSI et revue de direction réalisés ; état de préparation à la certification évalué.
+- **Mois 18 :** SOC fonctionnant selon le modèle de service approuvé ; résultat de l'audit externe de certification ISO/IEC 27001 consigné (la certification n'est pas garantie par le plan de programme).
+- **Mois 24 :** clôture du programme, validation des bénéfices et rapport final.
 
 ## 4. Budget
-- Budget Total : 10 000 000 €.
-- **Infrastructure Cloud :** 4 M€
-- **Outils et Personnel du SOC :** 3 M€
-- **Conseil (ISO 27001, PMO) :** 2 M€
-- **Réserve de Contingence :** 1 M€
+- Budget prévisionnel total : 10 000 000 €.
+- **Infrastructure cloud :** 4 M€
+- **Outils et personnel du SOC :** 3 M€
+- **Conseil (ISO/IEC 27001, PMO) :** 2 M€
+- **Réserve pour imprévus :** 1 M€
 
-## 5. Matrice RACI des Parties Prenantes
+## 5. Matrice RACI des parties prenantes
 
 | Activité | Conseil (Sponsor) | CISO | CIO | CFO |
 | :--- | :--- | :--- | :--- | :--- |
-| Approuver le Budget | **A** | C | I | R |
-| Exécuter la Migration Cloud | I | C | **A/R** | I |
-| Surveiller les KPI | I | **A/R** | C | I |
-| Approuver l'Acceptation du Risque | **A** | R | C | C |
+| Approuver le budget | **A** | C | I | R |
+| Exécuter la migration cloud | I | C | **A/R** | I |
+| Suivre les KPI | I | **A/R** | C | I |
+| Approuver l'acceptation du risque | **A** | R | C | C |
 
-*(A = Responsable final, R = Réalise, C = Consulté, I = Informé)*
+*(A = Accountable, R = Responsible, C = Consulted, I = Informed. Vérifier que chaque activité dispose d'un rôle clairement responsable au sens du dispositif de délégation de l'organisation.)*
 
-## 6. Autorité du Chef de Projet
-Le Chef de Programme pilote les lots approuvés et les engagements dans les limites de délégation. Il ne peut pas réallouer unilatéralement le budget de 10 M€, libérer la réserve de contingence ni accepter un risque résiduel à l'échelle de l'entreprise. Les changements dépassant les tolérances nécessitent l'approbation du Comité de Pilotage ; l'acceptation des risques relève du propriétaire de risque formellement délégataire ou du Conseil.
+## 6. Autorité du chef de programme
+Le chef de programme pilote les lots approuvés et les engagements dans les limites de délégation. Il ne peut pas réallouer unilatéralement le budget de 10 M€, libérer la réserve pour imprévus ni accepter un risque résiduel à l'échelle de l'entreprise. Les changements dépassant les tolérances nécessitent l'approbation du comité de pilotage ; l'acceptation des risques relève du propriétaire de risque formellement délégataire ou du conseil.
 
