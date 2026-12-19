@@ -23,7 +23,7 @@ Le programme est actuellement au statut Orange. Le chantier de migration cloud e
 
 | Risque | Statut | Atténuation |
 | :--- | :--- | :--- |
-| **Risque Fournisseur** (Retard de l'architecte cloud) | Élevé | Embauché un sous-traitant externe. Escaladé au responsable de compte AWS. |
+| **Risque Fournisseur** (Retard de l'architecte cloud) | Élevé | Recours à un architecte externe proposé ; mise en œuvre uniquement après approbation du changement et confirmation du budget, du périmètre et de l'autorisation d'achat. Escalade via le dispositif de gouvernance AWS/fournisseur convenu. |
 | **Épuisement du Personnel** (L'équipe SOC fait des heures supplémentaires) | Moyen | Budget approuvé pour embaucher 2 analystes SOC supplémentaires au Mois 7. |
 | **Dépassement de Budget** (Frais de conseil dépassant les prévisions) | Faible | Le CFO surveille mensuellement les factures de conseil. |
 
