@@ -2,6 +2,8 @@
 
 # Tableau de Bord Exécutif du Programme
 
+> **Tableau de bord illustratif :** GlobalLogistics, la période de reporting, le statut, les indicateurs, le budget et les bénéfices sont des données fictives de planification. Ils ne constituent ni des performances réelles du programme ni des économies vérifiées.
+
 **À :** Conseil d'Administration
 **De :** CISO
 **Date :** Mois 6 du Programme
