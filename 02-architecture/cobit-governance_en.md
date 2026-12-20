@@ -19,7 +19,7 @@ The Board must establish these three objectives for the Cyber Resilience Program
 - **Output:** Board-approved KPI targets.
 
 ### EDM03: Ensured Risk Optimization
-- **Action:** The Board defines the risk appetite. They agree to accept the residual risk of the 3 pillars (Cloud, ISO 27001, SOC).
+- **Action:** The Board approves the organisation's risk appetite and oversees material exposure across the programme. Each residual risk is accepted by its named accountable risk owner within delegated authority; the Board accepts only matters reserved to it.
 - **Output:** Risk appetite statement.
 
 ## 3. The Management Objectives

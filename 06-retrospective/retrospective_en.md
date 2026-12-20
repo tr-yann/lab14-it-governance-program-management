@@ -3,7 +3,7 @@
 # Retrospective: Lab 14
 
 ## What Worked Well
-- **Translating Tech to Business:** The Program Dashboard was the most important artifact. By showing the CEO that the phishing click rate dropped from 25% to 12%, we proved the money is being used effectively, rather than just saying "we installed a new firewall."
+- **Translating technology into business information:** The programme dashboard illustrates how management indicators can be presented. The 25% to 12% phishing-click figures are hypothetical scenario data, not measured results; they do not prove causation, programme effectiveness or realised financial benefit.
 - **COBIT EDM vs. PBRM:** Separating the Board's role (Evaluating and Directing) from the CISO's role (Planning and Building) removes the confusion that often happens in large transformations.
 
 ## What I Would Do Differently

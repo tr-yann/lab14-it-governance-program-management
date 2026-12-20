@@ -19,7 +19,7 @@ Le Conseil doit établir ces trois objectifs pour le Programme de Résilience Cy
 - **Livrable :** Des cibles de KPI approuvées par le Conseil.
 
 ### EDM03 : Assurer l'Optimisation des Risques
-- **Action :** Le Conseil définit l'appétit pour le risque. Il accepte le risque résiduel des 3 piliers (Cloud, ISO 27001, SOC).
+- **Action :** Le Conseil approuve l'appétit pour le risque de l'organisation et supervise les expositions significatives du programme. Chaque risque résiduel est accepté par son propriétaire responsable nommé, dans les limites de sa délégation ; le Conseil n'accepte que les risques relevant de sa compétence réservée.
 - **Livrable :** Une déclaration d'appétit pour le risque.
 
 ## 3. Les Objectifs de Gestion

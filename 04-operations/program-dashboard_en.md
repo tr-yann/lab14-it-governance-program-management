@@ -2,6 +2,8 @@
 
 # Executive Program Dashboard
 
+> **Illustrative dashboard:** GlobalLogistics, the reporting period, status, metrics, budget and benefits are fictional planning data. They are not actual programme performance or verified savings.
+
 **To:** Board of Directors
 **From:** CISO
 **Date:** Month 6 of the Program
