@@ -7,7 +7,7 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-A global logistics company has suffered three major cyber incidents in one year. The Board has approved a €10 million budget for a 2-year "Cyber Resilience Transformation Program." The CISO must now create an IT Governance structure using COBIT 2019 and manage the execution of this program using PMBOK principles to ensure the money is spent effectively and risks are reduced.
+This fictional case study assumes a global logistics company has suffered three major cyber incidents in one year. Its Board has approved a hypothetical €10 million budget for a two-year Cyber Resilience Transformation Program. The exercise develops a COBIT 2019 governance structure and a PMBOK-informed programme approach; the budget, incidents and expected benefits are scenario assumptions, not client results.
 
 ## Key Features
 - **IT Governance (COBIT 2019):** Mapping the governance system (EDM: Evaluate, Direct, Monitor) and defining the management objectives.
@@ -37,7 +37,7 @@ A global logistics company has suffered three major cyber incidents in one year.
 # Lab 14 : Gouvernance IT et Gestion de Programme
 
 ## Le Problème Métier
-Une entreprise mondiale de logistique a subi trois incidents cyber majeurs en un an. Le Conseil a approuvé un budget de 10 millions d'euros pour un "Programme de Transformation de la Résilience Cyber" de 2 ans. Le CISO doit maintenant créer une structure de Gouvernance IT utilisant COBIT 2019 et gérer l'exécution de ce programme en utilisant les principes PMBOK pour s'assurer que l'argent est dépensé efficacement et que les risques sont réduits.
+Cette étude de cas fictive suppose qu’une entreprise mondiale de logistique a subi trois incidents cyber majeurs en un an. Son Conseil a approuvé un budget hypothétique de 10 millions d’euros pour un programme de transformation de la résilience cyber sur deux ans. L’exercice élabore une structure de gouvernance COBIT 2019 et une approche de programme inspirée du PMBOK ; le budget, les incidents et les bénéfices attendus sont des hypothèses de scénario, et non des résultats clients.
 
 ## Fonctionnalités Clés
 - **Gouvernance IT (COBIT 2019) :** Cartographie du système de gouvernance (EDM : Évaluer, Diriger, Surveiller) et définition des objectifs de gestion.
