@@ -4,7 +4,7 @@
 
 ## Ce qui a bien fonctionné
 - **Traduire les éléments techniques en informations métier :** Le tableau de bord du programme illustre la présentation d'indicateurs de pilotage. Les taux de clic au phishing de 25 % et 12 % sont des données hypothétiques du scénario, et non des résultats mesurés ; ils ne prouvent ni causalité, ni efficacité du programme, ni bénéfice financier réalisé.
-- **COBIT EDM vs. PBRM :** Séparer le rôle du Conseil (Évaluer et Diriger) du rôle du CISO (Planifier et Construire) élimine la confusion qui se produit souvent dans les grandes transformations.
+- **Distinction entre gouvernance et management COBIT :** L’organe de gouvernance exerce les objectifs EDM (Évaluer, Diriger, Surveiller) ; le management exécutif organise et réalise les activités de management au sein des domaines APO, BAI, DSS et MEA. Le RSSI contribue à ces pratiques sans être automatiquement responsable de toutes les activités de planification, de réalisation et de surveillance.
 
 ## Ce que je ferais différemment
 - **Intégration Agile :** PMBOK est excellent pour la gouvernance de haut niveau, mais l'équipe de migration cloud utilisait Agile (Scrum). J'ajouterais une section sur la "Gestion de Projet Hybride" pour montrer comment intégrer les sprints Agile dans la structure en cascade du PMP.

@@ -4,7 +4,7 @@
 
 ## What Worked Well
 - **Translating technology into business information:** The programme dashboard illustrates how management indicators can be presented. The 25% to 12% phishing-click figures are hypothetical scenario data, not measured results; they do not prove causation, programme effectiveness or realised financial benefit.
-- **COBIT EDM vs. PBRM:** Separating the Board's role (Evaluating and Directing) from the CISO's role (Planning and Building) removes the confusion that often happens in large transformations.
+- **COBIT governance and management distinction:** The governing body exercises the EDM (Evaluate, Direct, Monitor) governance objectives; executive management organises and performs management activities across APO, BAI, DSS and MEA. The CISO contributes to these management practices but does not automatically own every planning, delivery and monitoring responsibility.
 
 ## What I Would Do Differently
 - **Agile Integration:** PMBOK is excellent for high-level governance, but the cloud migration team was using Agile (Scrum). I would add a section on "Hybrid Project Management" to show how to integrate Agile sprints into the PMP waterfall structure.
