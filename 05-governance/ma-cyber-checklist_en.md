@@ -2,8 +2,10 @@
 
 # M&A Cyber Due Diligence Checklist
 
+> **Illustrative portfolio template:** This checklist is a planning aid for a hypothetical transaction. It is not evidence of a completed due diligence exercise or legal advice. Applicability, scope and findings must be validated for each transaction by the relevant specialists.
+
 ## The Goal
-When acquiring a company, you inherit their cyber debt. This checklist is used during the Due Diligence phase to identify hidden liabilities before signing the deal.
+An acquisition may introduce inherited cyber risks, control gaps, contractual obligations and remediation costs. This checklist helps structure due diligence to identify and assess potential liabilities before signing the deal.
 
 ## 1. Governance & Compliance (Day 1 Risks)
 - [ ] Determine whether the target and each relevant entity/service fall within the scope of NIS2, DORA and GDPR; document the legal applicability assessment, competent authorities, registrations, open supervisory matters and remediation commitments.
@@ -24,4 +26,3 @@ When acquiring a company, you inherit their cyber debt. This checklist is used d
 - **Day 1:** Maintain network separation by default; permit only explicitly approved, monitored interconnections with documented business justification and rollback.
 - **Day 30:** Establish asset and identity inventories, incident escalation, endpoint protection coverage and central security telemetry, prioritising critical assets.
 - **Day 90:** Approve a risk-based IAM and network integration plan; migrate only after identity assurance, privileged access, logging, resilience and rollback tests pass.
-
