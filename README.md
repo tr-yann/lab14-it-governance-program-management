@@ -61,6 +61,10 @@ Une entreprise mondiale de logistique a subi trois incidents cyber majeurs en un
 
 *Note : Inclut une checklist de Due Diligence Cyber M&A dans `05-governance/`.*
 
+## Post-quantum migration governance
+
+- The Steering Committee should oversee a risk-ranked cryptographic inventory, trust-root and identity priorities, supplier readiness, funded milestones, validated migrations and treatment of non-upgradable assets. Distinguish interim strengthening of conventional cryptography from post-quantum migration.
+
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
 - [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)

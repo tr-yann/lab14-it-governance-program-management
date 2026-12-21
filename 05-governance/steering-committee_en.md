@@ -21,7 +21,11 @@ The SteerCo has the authority to:
 - Recommend residual-risk acceptance to the Board or formally delegated risk owner. The Committee may accept only risks within its written delegation and approved risk appetite.
 - Halt the program if the risk to the business becomes too high.
 
-## 5. Standard Agenda
+## 5. Post-quantum migration oversight
+
+The programme dashboard should track risk-ranked cryptographic inventory coverage, critical services prioritised, supplier roadmap evidence, certificate-authority and trust-root transition, hybrid key-establishment adoption, non-upgradable assets with approved treatment, funded milestones, test outcomes and residual risk. Separate interim hardening of conventional mechanisms from actual post-quantum migration. Do not treat inventory completion as the outcome: report validated migrations and the remaining exposure. Escalate unfunded supplier dependencies, hardware replacement and schedule conflicts to the executive sponsor.
+
+## 6. Standard Agenda
 1. **Review of Action Items:** (from previous meeting).
 2. **Program Status:** CISO presents the Dashboard (RAG status).
 3. **Financial Update:** CFO reviews burn rate vs. budget.
