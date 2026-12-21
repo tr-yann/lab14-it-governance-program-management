@@ -61,9 +61,10 @@ Cette étude de cas fictive suppose qu’une entreprise mondiale de logistique a
 
 *Note : Inclut une checklist de Due Diligence Cyber M&A dans `05-governance/`.*
 
-## Post-quantum migration governance
+## Post-quantum migration governance / Gouvernance de la migration post-quantique
 
 - The Steering Committee should oversee a risk-ranked cryptographic inventory, trust-root and identity priorities, supplier readiness, funded milestones, validated migrations and treatment of non-upgradable assets. Distinguish interim strengthening of conventional cryptography from post-quantum migration.
+- Le Comité de pilotage doit superviser l’inventaire cryptographique priorisé par le risque, les priorités relatives aux racines de confiance et aux identités, la préparation des fournisseurs, les jalons financés, les migrations validées et le traitement des actifs non évolutifs. Distinguer le renforcement transitoire de la cryptographie conventionnelle de la migration post-quantique.
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
