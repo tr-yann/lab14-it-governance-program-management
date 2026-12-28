@@ -61,6 +61,12 @@ Cette étude de cas fictive suppose qu’une entreprise mondiale de logistique a
 
 *Note : Inclut une checklist de Due Diligence Cyber M&A dans `05-governance/`.*
 
+## M&A valuation and sensitivity analysis
+
+- [DCF valuation methodology (EN/FR)](docs/DCF_VALUATION_METHODOLOGY_EN_FR.md)
+- [Deterministic DCF implementation](src/lab14/valuation.py)
+- [Valuation tests](tests/test_valuation.py)
+
 ## M&A due diligence and post-merger integration governance
 
 - [M&A enterprise due diligence and integration governance (EN)](05-governance/ma-enterprise-due-diligence-and-integration-governance_en.md)
