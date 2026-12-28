@@ -15,10 +15,10 @@ Un RSSI demande un financement pour un programme IAM. Le Conseil doit comprendre
 ## 2. Calcul illustratif
 Supposons qu'un modèle estime l'exposition annuelle aux pertes à 4,0 millions d'euros avant le programme et à 1,0 million après sa mise en œuvre. La réduction modélisée est de 3,0 millions d'euros par an ; il ne s'agit pas d'une économie de trésorerie garantie.
 
-Supposons que les coûts de mise en œuvre et d'exploitation de la première année s'élèvent au total à 600 000  EUR. Une comparaison simplifiée pour la première année serait la suivante :
-- Réduction du risque modélisée : 3 000 000  EUR
-- Coût de la première année : 600 000  EUR
-- Bénéfice net modélisé : 2 400 000  EUR
+Supposons que les coûts de mise en œuvre et d'exploitation de la première année s'élèvent au total à 600 000 EUR. Une comparaison simplifiée pour la première année serait la suivante :
+- Réduction du risque modélisée : 3 000 000 EUR
+- Coût de la première année : 600 000 EUR
+- Bénéfice net modélisé : 2 400 000 EUR
 - Ratio bénéfice/coût simplifié : 5,0x
 - ROI simplifié : (bénéfice moins coût) / coût = 400 %
 
