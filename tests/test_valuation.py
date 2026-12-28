@@ -60,3 +60,29 @@ def test_non_finite_inputs_are_rejected():
 def test_empty_sensitivity_grid_is_rejected():
     with pytest.raises(ValueError, match="at least one discount rate"):
         dcf_sensitivity((100.0,), 0.0, (), (0.02,))
+
+
+def test_terminal_value_share_is_reconciled_to_enterprise_value():
+    result = calculate_dcf(
+        DCFInputs(
+            free_cash_flows=(80.0, 90.0, 100.0),
+            discount_rate=0.11,
+            terminal_growth_rate=0.025,
+            net_debt=40.0,
+        )
+    )
+    assert result.terminal_value_share == pytest.approx(
+        result.present_value_terminal / result.enterprise_value
+    )
+
+
+def test_equity_value_can_be_negative_when_net_debt_exceeds_enterprise_value():
+    result = calculate_dcf(
+        DCFInputs(
+            free_cash_flows=(10.0,),
+            discount_rate=0.20,
+            terminal_growth_rate=0.01,
+            net_debt=1_000.0,
+        )
+    )
+    assert result.equity_value < 0
