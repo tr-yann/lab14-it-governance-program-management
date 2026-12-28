@@ -1,6 +1,6 @@
 import pytest
 
-from src.lab14.valuation import DCFInputs, calculate_dcf, dcf_sensitivity
+from lab14.valuation import DCFInputs, calculate_dcf, dcf_sensitivity
 
 
 def test_dcf_calculates_enterprise_and_equity_value():
