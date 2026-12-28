@@ -13,12 +13,12 @@ A CISO requests funding for an IAM programme. The Board needs to understand the 
 5. **Financial assessment:** Compare the expected benefit and total cost over the same time horizon. State the calculation method, discount rate where relevant, and sensitivity to key assumptions.
 
 ## 2. Illustrative calculation
-Assume a model estimates annualised loss exposure of €4.0 million before the programme and €1.0 million after implementation. The modelled reduction is €3.0 million per year, not a guaranteed cash saving.
+Assume a model estimates annualised loss exposure of EUR 4.0 million before the programme and EUR 1.0 million after implementation. The modelled reduction is EUR 3.0 million per year, not a guaranteed cash saving.
 
-Assume first-year implementation and operating costs total €600,000. A simple first-year comparison would be:
-- Modelled risk reduction: €3,000,000
-- First-year cost: €600,000
-- Net modelled benefit: €2,400,000
+Assume first-year implementation and operating costs total EUR 600,000. A simple first-year comparison would be:
+- Modelled risk reduction: EUR 3,000,000
+- First-year cost: EUR 600,000
+- Net modelled benefit: EUR 2,400,000
 - Simple benefit-to-cost ratio: 5.0x
 - Simple ROI: (benefit minus cost) / cost = 400%
 
