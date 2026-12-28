@@ -33,3 +33,14 @@ def test_readme_is_descriptive_and_no_markdown_deliverable_is_empty():
         and not path.read_text(encoding="utf-8-sig").strip()
     ]
     assert not empty, f"Empty Markdown deliverables: {empty}"
+
+
+def test_bilingual_ma_due_diligence_and_integration_deliverables_are_present():
+    required = (
+        "05-governance/ma-enterprise-due-diligence-and-integration-governance_en.md",
+        "05-governance/ma-enterprise-due-diligence-and-integration-governance_fr.md",
+    )
+    for relative_path in required:
+        path = ROOT / relative_path
+        assert path.is_file(), f"Missing M&A governance deliverable: {relative_path}"
+        assert len(path.read_text(encoding="utf-8-sig").strip()) >= 500
