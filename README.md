@@ -7,7 +7,7 @@
 English Version (Scroll down for French Version)
 
 ## Business Problem
-This fictional case study assumes a global logistics company has suffered three major cyber incidents in one year. Its Board has approved a hypothetical €10 million budget for a two-year Cyber Resilience Transformation Program. The exercise develops a COBIT 2019 governance structure and a PMBOK-informed programme approach; the budget, incidents and expected benefits are scenario assumptions, not client results.
+This fictional case study assumes a global logistics company has suffered three major cyber incidents in one year. Its Board has approved a hypothetical EUR 10 million budget for a two-year Cyber Resilience Transformation Program. The exercise develops a COBIT 2019 governance structure and a PMBOK-informed programme approach; the budget, incidents and expected benefits are scenario assumptions, not client results.
 
 ## Key Features
 - **IT Governance (COBIT 2019):** Mapping the governance system (EDM: Evaluate, Direct, Monitor) and defining the management objectives.
