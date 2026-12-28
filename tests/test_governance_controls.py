@@ -6,7 +6,7 @@ ROOT = Path(__file__).resolve().parents[1]
 def test_programme_authority_and_residual_risk_delegation_are_limited():
     charter = (ROOT / "03-implementation/pmp-charter_en.md").read_text(encoding="utf-8")
     committee = (ROOT / "05-governance/steering-committee_en.md").read_text(encoding="utf-8")
-    assert "cannot unilaterally reallocate the €10M budget" in charter
+    assert "cannot unilaterally reallocate the EUR 10M budget" in charter
     assert "only risks within its written delegation" in committee
 
 
