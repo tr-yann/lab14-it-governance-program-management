@@ -11,7 +11,7 @@ COBIT 2019 sépare clairement la Gouvernance de la Gestion :
 Le Conseil doit établir ces trois objectifs pour le Programme de Résilience Cyber :
 
 ### EDM01 : Assurer la Mise en Place et la Maintenance du Cadre de Gouvernance
-- **Action :** Le Conseil approuve le cadre COBIT comme modèle opérationnel pour le programme de 10 M€.
+- **Action :** Le Conseil approuve le cadre COBIT comme modèle opérationnel pour le programme de 10 M EUR.
 - **Livrable :** Une charte de gouvernance formelle.
 
 ### EDM02 : Assurer la Livraison des Bénéfices
