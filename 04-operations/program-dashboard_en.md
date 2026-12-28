@@ -10,7 +10,7 @@
 **Subject:** Cyber Resilience Transformation - Progress and ROI
 
 ## 1. Overall Status: Amber
-The programme is currently Amber. The cloud migration workstream is delayed by vendor dependencies. Any use of the €1M contingency reserve for an external architect is subject to documented change control, Steering Committee approval, updated forecast-at-completion and confirmation that the expenditure remains within the approved business case.
+The programme is currently Amber. The cloud migration workstream is delayed by vendor dependencies. Any use of the EUR 1M contingency reserve for an external architect is subject to documented change control, Steering Committee approval, updated forecast-at-completion and confirmation that the expenditure remains within the approved business case.
 
 ## 2. Key Performance Indicators (KPIs)
 
@@ -30,6 +30,6 @@ The programme is currently Amber. The cloud migration workstream is delayed by v
 | **Budget Overrun** (Consulting fees exceeding forecast) | Low | CFO is monitoring consulting invoices monthly. |
 
 ## 4. Return on Investment (ROI)
-- **Cost avoidance:** The €5M estimate is a scenario-based forecast, not a realised saving. Validate it against the outage loss model, probability assumptions and independently reviewed benefits baseline.
+- **Cost avoidance:** The EUR 5M estimate is a scenario-based forecast, not a realised saving. Validate it against the outage loss model, probability assumptions and independently reviewed benefits baseline.
 - **Insurance premium:** The 15% reduction is an unconfirmed planning assumption. Obtain written insurer/broker evidence before reporting it as an expected benefit; certification does not guarantee a premium reduction.
 
