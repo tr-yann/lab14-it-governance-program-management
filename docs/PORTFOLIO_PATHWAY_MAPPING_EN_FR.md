@@ -1,4 +1,4 @@
-# Lab 14 — Dual-door pathway application / Application aux parcours des deux portes
+# Lab 14 - Dual-door pathway application / Application aux parcours des deux portes
 
 **Identity / Identité:** Door A and Door B co-primary. / Portes A et B co-principales.
 
@@ -14,7 +14,7 @@ Gouvernance IT et d'entreprise, alignement stratégique, supervision de l'archit
 |---|---|---|
 | Employment / Emploi | **Primary** | DSI/CIO, IT governance director, transformation director, programme/portfolio director and corporate-development leadership case. Demonstrate investment prioritisation, steering, risk escalation, benefits ownership and executive reporting. |
 | Consulting / Conseil et entrepreneuriat | **Primary** | Governance and programme assurance; IT/cyber M&A workstream coordination; integration governance design; synergy tracking and benefits assurance. Each engagement requires a defined mandate, scope, assumptions, exclusions, client inputs and acceptance criteria. |
-| Doctoral research / Recherche doctorale | **Supporting** | Non-AI research direction: strategic alignment, corporate governance, programme performance and post-acquisition integration. Candidate question: which governance mechanisms support value realisation after cross-border acquisitions? Research remains a proposal until literature, data access, methods and ethics are approved. |
+| Doctoral research / Recherche doctorale | **Supporting** | Non-automated decision systems research direction: strategic alignment, corporate governance, programme performance and post-acquisition integration. Candidate question: which governance mechanisms support value realisation after cross-border acquisitions? Research remains a proposal until literature, data access, methods and ethics are approved. |
 | Institutional and international / Institutionnel et international | **Primary** | Governance of international programmes and investment portfolios, multi-stakeholder accountability, cross-border operating models, budget oversight and performance reporting. |
 | Enterprise development / Développement d'entreprise | **Primary** | Capital allocation, business-case challenge, DCF and sensitivity analysis, transaction governance, integration roadmap, synergy ownership and value-realisation dashboard. |
 
