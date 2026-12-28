@@ -19,7 +19,7 @@ Exécuter un programme de deux ans et de 10 M EUR pour transformer GlobalLogisti
 - **Mois 24 :** clôture du programme, validation des bénéfices et rapport final.
 
 ## 4. Budget
-- Budget prévisionnel total : 10 000 000  EUR.
+- Budget prévisionnel total : 10 000 000 EUR.
 - **Infrastructure cloud :** 4 M EUR
 - **Outils et personnel du SOC :** 3 M EUR
 - **Conseil (ISO/IEC 27001, PMO) :** 2 M EUR
