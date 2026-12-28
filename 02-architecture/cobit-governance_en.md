@@ -11,7 +11,7 @@ COBIT 2019 clearly separates Governance from Management:
 The Board must establish these three objectives for the Cyber Resilience Program:
 
 ### EDM01: Ensured Governance Framework Setting and Maintenance
-- **Action:** The Board approves the COBIT framework as the operating model for the €10M program.
+- **Action:** The Board approves the COBIT framework as the operating model for the EUR 10M program.
 - **Output:** A formal governance charter.
 
 ### EDM02: Ensured Benefits Delivery
