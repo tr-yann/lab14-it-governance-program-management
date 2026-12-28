@@ -1,4 +1,4 @@
-﻿[Read in English](ma-cyber-checklist_en.md) | Version Française
+[Read in English](ma-cyber-checklist.en.md) | Version Française
 
 # Checklist de Due Diligence Cyber (M&A)
 

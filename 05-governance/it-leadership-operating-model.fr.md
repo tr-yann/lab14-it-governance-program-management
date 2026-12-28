@@ -1,4 +1,4 @@
-[English version](it-leadership-operating-model_en.md)
+[English version](it-leadership-operating-model.en.md)
 
 # Modèle opérationnel de direction des systèmes d'information : DSI, CIO et RSSI
 

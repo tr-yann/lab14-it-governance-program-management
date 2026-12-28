@@ -1,4 +1,4 @@
-﻿# Lab 14: IT Governance and Program Management
+# Lab 14: IT Governance and Program Management
 
 [English](#english-version) | [Français](#french-version)
 
@@ -63,14 +63,14 @@ Cette étude de cas fictive suppose qu’une entreprise mondiale de logistique a
 
 ## M&A valuation and sensitivity analysis
 
-- [DCF valuation methodology (EN/FR)](docs/DCF_VALUATION_METHODOLOGY_EN_FR.md)
+- [DCF valuation methodology (EN/FR)](docs/DCF_VALUATION_METHODOLOGY.en-fr.md)
 - [Deterministic DCF implementation](src/lab14/valuation.py)
 - [Valuation tests](tests/test_valuation.py)
 
 ## M&A due diligence and post-merger integration governance
 
-- [M&A enterprise due diligence and integration governance (EN)](05-governance/ma-enterprise-due-diligence-and-integration-governance_en.md)
-- [Gouvernance de la due diligence M&A et de l'intégration post-fusion (FR)](05-governance/ma-enterprise-due-diligence-and-integration-governance_fr.md)
+- [M&A enterprise due diligence and integration governance (EN)](05-governance/ma-enterprise-due-diligence-and-integration-governance.en.md)
+- [Gouvernance de la due diligence M&A et de l'intégration post-fusion (FR)](05-governance/ma-enterprise-due-diligence-and-integration-governance.fr.md)
 
 ## Post-quantum migration governance / Gouvernance de la migration post-quantique
 
@@ -79,9 +79,9 @@ Cette étude de cas fictive suppose qu’une entreprise mondiale de logistique a
 
 ## Advanced threat and resilience assurance / Assurance des menaces et de la résilience
 
-- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE_EN_FR.md)
+- [Advanced threat and resilience assurance (EN/FR)](docs/ADVANCED_THREAT_AND_RESILIENCE_ASSURANCE.en-fr.md)
 
 ## IT leadership operating model
 
-- [CIO, DSI and CISO operating model (EN)](05-governance/it-leadership-operating-model_en.md)
-- [Modèle opérationnel CIO, DSI et RSSI (FR)](05-governance/it-leadership-operating-model_fr.md)
+- [CIO, DSI and CISO operating model (EN)](05-governance/it-leadership-operating-model.en.md)
+- [Modèle opérationnel CIO, DSI et RSSI (FR)](05-governance/it-leadership-operating-model.fr.md)

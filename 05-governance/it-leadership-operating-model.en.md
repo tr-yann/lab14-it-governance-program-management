@@ -1,4 +1,4 @@
-[Version française](it-leadership-operating-model_fr.md)
+[Version française](it-leadership-operating-model.fr.md)
 
 # IT Leadership Operating Model: CIO, DSI and CISO
 

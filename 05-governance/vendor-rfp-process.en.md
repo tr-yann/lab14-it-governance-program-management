@@ -1,4 +1,4 @@
-[Lire en Français](vendor-rfp-process_fr.md) | English Version
+[Lire en Français](vendor-rfp-process.fr.md) | English Version
 
 # Vendor Procurement and RFP Process
 

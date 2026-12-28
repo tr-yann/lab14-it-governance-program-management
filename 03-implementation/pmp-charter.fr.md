@@ -1,4 +1,4 @@
-﻿[Read in English](pmp-charter_en.md) | Version Française
+[Read in English](pmp-charter.en.md) | Version Française
 
 # Charte de programme PMP : transformation de la résilience cyber
 

@@ -1,4 +1,4 @@
-[Read in English](vendor-rfp-process_en.md) | Version Française
+[Read in English](vendor-rfp-process.en.md) | Version Française
 
 # Processus d'achat fournisseur et d'appel d'offres (RFP)
 

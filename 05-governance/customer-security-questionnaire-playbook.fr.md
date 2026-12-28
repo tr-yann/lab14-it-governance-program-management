@@ -1,4 +1,4 @@
-﻿[Read in English](customer-security-questionnaire-playbook_en.md) | Version Française
+[Read in English](customer-security-questionnaire-playbook.en.md) | Version Française
 
 # Playbook Questionnaires de Sécurité Clients & Due Diligence
 

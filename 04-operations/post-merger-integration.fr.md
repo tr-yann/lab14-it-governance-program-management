@@ -1,4 +1,4 @@
-[Read in English](post-merger-integration_en.md) | Version Française
+[Read in English](post-merger-integration.en.md) | Version Française
 
 # Playbook d'intégration post-fusion (PMI)
 

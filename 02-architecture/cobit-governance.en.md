@@ -1,4 +1,4 @@
-﻿[Lire en Français](cobit-governance_fr.md) | English Version
+[Lire en Français](cobit-governance.fr.md) | English Version
 
 # COBIT 2019 Governance Model
 
