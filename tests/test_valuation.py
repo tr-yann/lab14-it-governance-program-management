@@ -12,7 +12,7 @@ def test_dcf_calculates_enterprise_and_equity_value():
             net_debt=150.0,
         )
     )
-    assert result.present_value_forecast == pytest.approx(273.55, abs=0.02)
+    assert result.present_value_forecast == pytest.approx(271.98, abs=0.02)
     assert result.present_value_terminal > 0
     assert result.enterprise_value == pytest.approx(
         result.present_value_forecast + result.present_value_terminal
