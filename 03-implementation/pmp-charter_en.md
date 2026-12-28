@@ -5,7 +5,7 @@
 > **Illustrative case study:** GlobalLogistics, the programme scope, dates, budget and benefits are fictional planning assumptions. They are not actual client results or a validated estimate.
 
 ## 1. Project Purpose
-To execute a 2-year, €10M programme to transform GlobalLogistics from a reactive IT security posture to a proactive, governed and resilient organisation.
+To execute a 2-year, EUR 10M programme to transform GlobalLogistics from a reactive IT security posture to a proactive, governed and resilient organisation.
 
 ## 2. Scope
 - **In scope:** AWS cloud migration, implementation and operation of an information security management system (ISMS), preparation for an ISO/IEC 27001 certification audit, and SOC establishment.
@@ -19,11 +19,11 @@ To execute a 2-year, €10M programme to transform GlobalLogistics from a reacti
 - **Month 24:** Programme closure, benefits validation and final report.
 
 ## 4. Budget
-- Total planning budget: €10,000,000.
-- **Cloud Infrastructure:** €4M
-- **SOC Tools and Staffing:** €3M
-- **Consulting (ISO/IEC 27001, PMO):** €2M
-- **Contingency Reserve:** €1M
+- Total planning budget: EUR 10,000,000.
+- **Cloud Infrastructure:** EUR 4M
+- **SOC Tools and Staffing:** EUR 3M
+- **Consulting (ISO/IEC 27001, PMO):** EUR 2M
+- **Contingency Reserve:** EUR 1M
 
 ## 5. Stakeholder RACI Matrix
 
@@ -37,5 +37,5 @@ To execute a 2-year, €10M programme to transform GlobalLogistics from a reacti
 *(A = Accountable, R = Responsible, C = Consulted, I = Informed. Confirm that each activity has one clearly accountable role under the organisation's delegation framework.)*
 
 ## 6. Project Manager Authority
-The Programme Manager may manage approved work packages and commitments within delegated tolerances. The Programme Manager cannot unilaterally reallocate the €10M budget, release contingency or accept enterprise-level residual risk. Changes beyond tolerance require Steering Committee approval; risk acceptance remains with the formally delegated risk owner or Board.
+The Programme Manager may manage approved work packages and commitments within delegated tolerances. The Programme Manager cannot unilaterally reallocate the EUR 10M budget, release contingency or accept enterprise-level residual risk. Changes beyond tolerance require Steering Committee approval; risk acceptance remains with the formally delegated risk owner or Board.
 
