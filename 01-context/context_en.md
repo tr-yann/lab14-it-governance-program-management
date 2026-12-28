@@ -5,7 +5,7 @@
 ## Scenario
 "GlobalLogistics" is a fictional international logistics group with 20,000 employees across 15 countries. The scenario assumes it has suffered a ransomware incident that disrupted shipping, a data breach involving customer invoices and a DDoS incident affecting its tracking portal.
 
-The Board has approved a two-year transformation programme with an illustrative €10 million budget. The programme has three workstreams:
+The Board has approved a two-year transformation programme with an illustrative EUR 10 million budget. The programme has three workstreams:
 1. **Technology and resilience:** Assess cloud, on-premises and hybrid options; adopt Zero Trust principles and modernise infrastructure based on business and risk requirements.
 2. **Governance and assurance:** Strengthen IT governance, security management and regulatory compliance, including NIS2 where the group or relevant entities fall within scope.
 3. **Operations:** Establish an appropriate security monitoring and incident-response capability, with 24/7 coverage where justified by risk and operating needs.
